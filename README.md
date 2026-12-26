@@ -2,6 +2,17 @@
 
 A full-stack MERN operations hub for tracking cloud/production incidents, managing incident lifecycles, running interactive recovery runbooks, and generating structured Markdown postmortem reports.
 
+## What Is This Project? (In Plain English)
+
+When a server or website breaks in production, developers usually scramble through chat messages and scattered notes to figure out what happened and how to fix it. Once it's fixed, those lessons often get forgotten.
+
+**Incident & Runbook Hub** solves that by acting like a **smart logbook and playbook** for engineering teams—not just a static folder of error notes:
+
+1. **Incident Logbook (Track Every Outage):** Every crash or error is saved in MongoDB as a structured **incident snapshot**—recording what broke, which service was affected, severity (`SEV-1` to `SEV-4`), and a timestamped **timeline** as it moves from `INVESTIGATING` → `IDENTIFIED` → `MONITORING` → `RESOLVED`.
+2. **Automatic Resolution Timer (MTTR):** The app automatically tracks how long each outage lasted from the moment it was logged until it was marked `RESOLVED`, then rolls those numbers into live dashboard metrics (Active, Resolved, and Average MTTR).
+3. **Interactive Fix Playbooks (Runbooks):** Fixes are stored as **step-by-step checkable runbooks** with one-click copyable terminal commands—so the next time the same error happens, anyone on the team can link the runbook and check off each recovery step right in the browser (progress is saved in MongoDB).
+4. **One-Click Postmortem Export:** After resolving an incident, the app pulls the snapshot, timeline, root cause, and follow-up action items into a clean **Markdown Postmortem Report** you can copy straight into GitHub, Slack, or Notion.
+
 ---
 
 ## 1. Features & Functionality

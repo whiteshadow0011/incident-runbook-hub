@@ -2,7 +2,7 @@
 
 A full-stack MERN operations hub for tracking cloud/production incidents, managing incident lifecycles, running interactive recovery runbooks, and generating structured Markdown postmortem reports.
 
-## What Is This Project? (In Plain English)
+## What Is This Project? 
 
 When a server or website breaks in production, developers usually scramble through chat messages and scattered notes to figure out what happened and how to fix it. Once it's fixed, those lessons often get forgotten.
 
